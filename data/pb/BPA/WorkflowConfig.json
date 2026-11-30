@@ -28,7 +28,7 @@
 				"F-CNGS"
 			],
 			"minArea": 0.0,
-			"maxArea": 500.0,
+			"maxArea": 2023.43,
 			"businessService": "BPA_MC"
 		},
 		{
@@ -58,7 +58,7 @@
 				"F-CNGS"
 			],
 			"minArea": 0.0,
-			"maxArea": 500.0,
+			"maxArea": 2023.43,
 			"businessService": "BPA_NP"
 		},
 		{
@@ -190,7 +190,7 @@
 				"F-PS",
 				"F-CNGS"
 			],
-			"minArea": 500.0,
+			"minArea": 2023.43,
 			"maxArea": 9999999.0,
 			"businessService": "BPA_MC_HIGH"
 		},
@@ -220,7 +220,7 @@
 				"F-PS",
 				"F-CNGS"
 			],
-			"minArea": 500.0,
+			"minArea": 2023.43,
 			"maxArea": 9999999.0,
 			"businessService": "BPA_NP_HIGH"
 		},
