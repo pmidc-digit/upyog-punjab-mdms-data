@@ -25932,6 +25932,43 @@
       "navigationURL": "/digit-ui/employee/transferAppointment/jurisdiction",
       "path": "Transfer Appointment.Jurisdiction Management",
       "leftIcon": "social:people"
+    },
+    {
+      "id": 89001110,
+      "name": "Swach LME-wise Employee Report",
+      "url": "url",
+      "displayName": "Swach LME-wise Employee Report",
+      "orderNumber": 1,
+      "queryParams": "",
+      "parentModule": "rainmaker-swach",
+      "enabled": true,
+      "serviceCode": "PGR",
+      "path": "Swach Reports.Swach LME-wise Employee Report",
+      "navigationURL": "report/rainmaker-swach/SwachLMEwiseEmployeeReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89001120,
+      "name": "Swach LME-wise Employee Report",
+      "url": "/report/rainmaker-swach/SwachLMEwiseEmployeeReport/metadata/_get",
+      "displayName": "Swach LME-wise Employee Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "MiscReceipt",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001130,
+      "name": "Swach LME-wise Employee Report",
+      "url": "/report/rainmaker-swach/SwachLMEwiseEmployeeReport/_get",
+      "displayName": "Swach LME-wise Employee Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "MiscReceipt",
+      "code": "null",
+      "path": ""
     }
   ]
 }

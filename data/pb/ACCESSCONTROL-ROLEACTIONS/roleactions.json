@@ -46213,6 +46213,24 @@
       "actionid": 2037,
       "actioncode": "",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001130,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001120,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 89001110,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }
