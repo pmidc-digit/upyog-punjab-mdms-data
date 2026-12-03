@@ -1,0 +1,192 @@
+{
+  "tenantId": "pb",
+  "moduleName": "tenant",
+  "swachhataCategoryMapping": [
+    {
+      "msevaServiceCode": "DeadAnimals",
+      "categoryId": 1,
+      "categoryName": "Removal of Dead Animals",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "DamagedGarbageBin",
+      "categoryId": 2,
+      "categoryName": "Dustbins Not Cleaned",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "GarbageNeedsTobeCleared",
+      "categoryId": 3,
+      "categoryName": "Garbage Dump",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "GarbageOnVacantPlots",
+      "categoryId": 3,
+      "categoryName": "Garbage Dump",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "IllegalGarbageDumpGarbageVulnerablePoint",
+      "categoryId": 3,
+      "categoryName": "Garbage Dump",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "IllegalDumpingOfBiomedicalHazardousSlaughterHouseWaste",
+      "categoryId": 3,
+      "categoryName": "Garbage Dump",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "SingleUsePlasticViolation",
+      "categoryId": 3,
+      "categoryName": "Garbage Dump",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "VehicleCarryingGarbageWithoutNet",
+      "categoryId": 4,
+      "categoryName": "Garbage Vehicle Not Arrived",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "NonSweepingOfRoad",
+      "categoryId": 5,
+      "categoryName": "Sweeping Not Done",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "RemovalOfSiltFromRoad",
+      "categoryId": 5,
+      "categoryName": "Sweeping Not Done",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "NoWaterOrElectricityinPublicToilet",
+      "categoryId": 7,
+      "categoryName": "No Water Supply in Public Toilet",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "PublicToiletIsDamaged",
+      "categoryId": 8,
+      "categoryName": "Blockage in Public Toilet",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "DirtyOrSmellyPublicToilets",
+      "categoryId": 9,
+      "categoryName": "Uncleaning Public Toilet",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "ManholeCoverMissingOrDamaged",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "SewageMainHoleCoverMissingOrBroken",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "DamagedMissingDrainCover",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "OverflowingOrBlockedDrain",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "CleaningOfDrains",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "CleaningOfRoadGullies",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "RoadJalliBroken",
+      "categoryId": 10,
+      "categoryName": "Open Manholes or Drains",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "BlockOrOverflowingSewage",
+      "categoryId": 11,
+      "categoryName": "Overflow of Sewerage or Storm Water",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "illegalDischargeOfSewage",
+      "categoryId": 11,
+      "categoryName": "Overflow of Sewerage or Storm Water",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "CleaningOfSewageRemoveSLURRYGaar",
+      "categoryId": 11,
+      "categoryName": "Overflow of Sewerage or Storm Water",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "FoulSmellFromSewerLine",
+      "categoryId": 11,
+      "categoryName": "Overflow of Sewerage or Storm Water",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "WaterLoggedRoad",
+      "categoryId": 12,
+      "categoryName": "Stagnant Water on Road/ Open Area",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "WaterEnteredHouseRainySeason",
+      "categoryId": 12,
+      "categoryName": "Stagnant Water on Road/ Open Area",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "ConstructionMaterialLyingOntheRoad",
+      "categoryId": 14,
+      "categoryName": "Removal of Debris/Construction Material",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "FallenTree",
+      "categoryId": 14,
+      "categoryName": "Removal of Debris/Construction Material",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "BurningOfGarbage",
+      "categoryId": 15,
+      "categoryName": "Burning of Garbage in Open Space",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "OpenDefecation",
+      "categoryId": 16,
+      "categoryName": "Open Defecation",
+      "active": true
+    },
+    {
+      "msevaServiceCode": "CongressGrassCutting",
+      "categoryId": 28,
+      "categoryName": "Cleanliness Target Unit (Dirty Spot)",
+      "active": true
+    }
+  ]
+}
