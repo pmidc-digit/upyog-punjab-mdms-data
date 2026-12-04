@@ -25969,6 +25969,30 @@
       "serviceCode": "MiscReceipt",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89001134,
+      "name": "Base BusinessService Search",
+      "url": "/egov-workflow-v2/egov-wf/businessservice/_searchNames",
+      "parentModule": "",
+      "displayName": "Base BusinessService Search",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "egov-workflow-v2",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001135,
+      "name": "BusinessService State Search",
+      "url": "/egov-workflow-v2/egov-wf/businessservice/_searchStates",
+      "parentModule": "",
+      "displayName": "BusinessService State Search",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "egov-workflow-v2",
+      "code": "null",
+      "path": ""
     }
   ]
 }
