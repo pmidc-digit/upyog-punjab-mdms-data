@@ -7,18 +7,18 @@
             "active": true,
             "businessService": [
                 "adv-services",
-                "WS",
-                "WS.ONE_TIME_FEE_OLD",
-                "WS.ONE_TIME_FEE",
                 "PT",
-                "chb-services",
-                "WS_OLD"
+                "chb-services"
             ]
         },
                 {
             "gateway": "RAZORPAY",
             "active": true,
             "businessService": [
+                "WS",
+                "WS.ONE_TIME_FEE_OLD",
+                "WS.ONE_TIME_FEE",
+                "WS_OLD",
                 "GC.ONE_TIME_FEE",
                 "SW",
                 "TL",
