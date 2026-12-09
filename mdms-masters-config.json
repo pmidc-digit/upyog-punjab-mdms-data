@@ -94,6 +94,11 @@
       "masterName": "roleGroups",
       "isStateLevel": true,
       "uniqueKeys": []
+    },
+    "obpasExcludedRoles": {
+      "masterName": "obpasExcludedRoles",
+      "isStateLevel": true,
+      "uniqueKeys": ["$.code"]
     }
   },
   "ACCESSCONTROL-ROLEACTIONS": {
