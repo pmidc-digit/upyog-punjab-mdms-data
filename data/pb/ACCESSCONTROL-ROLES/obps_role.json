@@ -1,0 +1,66 @@
+{
+  "tenantId": "pb",
+  "moduleName": "ACCESSCONTROL-ROLES",
+  "obpasExcludedRoles": [
+    {
+      "code": "OBPAS_BPA_LOW_RISE_APPROVER",
+      "name": "OBPAS BPA LOW RISE APPROVER",
+      "description": "Low rise approver Building Plan",
+      "groupId": "025"
+    },
+    {
+      "code": "NOC_RESIDENTIAL_APPROVER",
+      "name": "NoC Residential Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_COMMERCIAL_APPROVER",
+      "name": "NoC Commercial Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_INDUSTRIAL_APPROVER",
+      "name": "NoC Industrial Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_GROUP_HOUSING_APPROVER",
+      "name": "NoC Group Housing Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_RESIDENTIAL_ROLLBACK_APPROVER",
+      "name": "NoC Residential Rollback Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_COMMERCIAL_ROLLBACK_APPROVER",
+      "name": "NoC Commercial Rollback Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_INDUSTRIAL_ROLLBACK_APPROVER",
+      "name": "NoC Industrial Rollback Approver",
+      "description": "OBPAS NOC Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "NOC_GROUP_HOUSING_ROLLBACK_APPROVER",
+      "name": "NoC Group Housing Rollback Approver",
+      "description": "OBPAS NOC Rollback Approver",
+      "groupId": "004"
+    },
+    {
+      "code": "OBPAS_NOC_ROLLBACK_APPROVER",
+      "name": "OBPAS NoC Rollback Approver",
+      "description": "OBPAS NOC Rollback Approver",
+      "groupId": "004"
+    }
+  ]
+}
