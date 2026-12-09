@@ -25696,7 +25696,7 @@
       "sidebarURL": "/digit-ui/citizen/obps-home"
     },
     {
-      "id": 89555200001,
+      "id": 895552001,
       "name": "District Wise and ULB Wise Status of the Files",
       "url": "url",
       "displayName": "District Wise and ULB Wise Status of the Files",
@@ -25711,7 +25711,7 @@
       "rightIcon": ""
     },
     {
-      "id": 89555210002,
+      "id": 895552102,
       "name": "District Wise and ULB Wise Status of the Files",
       "url": "/report/rainmaker-obpas_bpa/DistrictUlbWiseFileStatus/metadata/_get",
       "displayName": "District Wise and ULB Wise Status of the Files",
@@ -25722,7 +25722,7 @@
       "path": ""
     },
     {
-      "id": 89555220003,
+      "id": 895552203,
       "name": "District Wise and ULB Wise Status of the Files",
       "url": "/report/rainmaker-obpas_bpa/DistrictUlbWiseFileStatus/_get",
       "displayName": "District Wise and ULB Wise Status of the Files",
@@ -26027,6 +26027,80 @@
       "orderNumber": 0,
       "enabled": false,
       "serviceCode": "egov-workflow-v2",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89008042,
+      "name": "Officer Wise Pendency Status Report",
+      "url": "url",
+      "displayName": "Officer Wise Pendency Status Report",
+      "orderNumber": 2,
+      "queryParams": "",
+      "parentModule": "BUILDING PLAN REPORTS",
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "path": "BUILDING PLAN REPORTS.Officer Wise Pendency Status Report",
+      "navigationURL": "report/rainmaker-obpas_bpa/OfficerWisePendencyStatusReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89008053,
+      "name": "Officer Wise Pendency Status Report",
+      "url": "/report/rainmaker-obpas_bpa/OfficerWisePendencyStatusReport/metadata/_get",
+      "displayName": "ULB Wise All Modules Application Status Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89008064,
+      "name": "Officer Wise Pendency Status Report",
+      "url": "/report/rainmaker-obpas_bpa/OfficerWisePendencyStatusReport/_get",
+      "displayName": "ULB Wise All Modules Application Status Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89008071,
+      "name": "OBPAS Successful Payment Report",
+      "url": "url",
+      "displayName": "OBPAS Successful Payment Report",
+      "orderNumber": 3,
+      "queryParams": "",
+      "parentModule": "BUILDING PLAN REPORTS",
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "path": "BUILDING PLAN REPORTS.OBPAS Successful Payment Report",
+      "navigationURL": "report/rainmaker-obpas_bpa/OBPAS_Successful_Payment_Report",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 89008072,
+      "name": "OBPAS Successful Payment Report",
+      "url": "/report/rainmaker-obpas_bpa/OBPAS_Successful_Payment_Report/metadata/_get",
+      "displayName": "OBPAS Successful Payment Report",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89008073,
+      "name": "OBPAS Successful Payment Report",
+      "url": "/report/rainmaker-obpas_bpa/OBPAS_Successful_Payment_Report/_get",
+      "displayName": "OBPAS Successful Payment Report",
+      "orderNumber": 3,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
       "code": "null",
       "path": ""
     }
