@@ -1296,6 +1296,12 @@
       "groupId": "025"
     },
     {
+      "code": "WORKFLOW_CUSTOMIZATION",
+      "name": "WORKFLOW CUSTOMIZATION",
+      "description": "Administrator which can customize OBPAS workflow states",
+      "groupId": "025"
+    },
+    {
       "code": "OBPAS_HELPDESK",
       "name": "OBPAS Helpdesk ",
       "description": "OBPAS Helpdesk",
