@@ -25948,6 +25948,20 @@
       "leftIcon": "social:people"
     },
     {
+      "id": 89001136,
+      "name": "WORKFLOWCUSTOMIZATION",
+      "url": "url",
+      "displayName": "Workflow Customization",
+      "orderNumber": 101,
+      "parentModule": "",
+      "enabled": true,
+      "serviceCode": "OBPASADMIN",
+      "code": "null",
+      "navigationURL": "/digit-ui/employee/transferAppointment/workflowCustomization",
+      "path": "Transfer Appointment.Workflow Customization",
+      "leftIcon": "social:people"
+    },
+    {
       "id": 89001110,
       "name": "Swach LME-wise Employee Report",
       "url": "url",
