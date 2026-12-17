@@ -46381,6 +46381,42 @@
       "actionid": 89008073,
       "actioncode": "",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "RL_ADMIN",
+      "actionid": 8911000,
+      "actioncode": "RNL",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "RL_ADMIN",
+      "actionid": 8911001,
+      "actioncode": "RNL",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "RL_ADMIN",
+      "actionid": 8911002,
+      "actioncode": "RNL",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "RL_ADMIN",
+      "actionid": 8911003,
+      "actioncode": "RNL",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "RL_ADMIN",
+      "actionid": 8911004,
+      "actioncode": "RNL",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "RL_ADMIN",
+      "actionid": 8911005,
+      "actioncode": "RNL",
+      "tenantId": "pb"
     }
   ]
 }

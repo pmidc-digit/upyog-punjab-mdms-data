@@ -22118,6 +22118,72 @@
       "path": ""
     },
     {
+      "id": 8911000,
+      "name": "CreateRLArea",
+      "url": "/rl-services/area/v1/_create",
+      "displayName": "Create RL Area",
+      "orderNumber": 8,
+      "enabled": false,
+      "serviceCode": "RENT_N_LEASE",
+      "code": "RNL",
+      "path": ""
+    },
+    {
+      "id": 8911001,
+      "name": "UpdateRLArea",
+      "url": "/rl-services/area/v1/_update",
+      "displayName": "Update RL Area",
+      "orderNumber": 9,
+      "enabled": false,
+      "serviceCode": "RENT_N_LEASE",
+      "code": "RNL",
+      "path": ""
+    },
+    {
+      "id": 8911002,
+      "name": "SearchRLArea",
+      "url": "/rl-services/area/v1/_search",
+      "displayName": "Search RL Area",
+      "orderNumber": 10,
+      "enabled": false,
+      "serviceCode": "RENT_N_LEASE",
+      "code": "RNL",
+      "path": ""
+    },
+    {
+      "id": 8911003,
+      "name": "CreateRLProperty",
+      "url": "/rl-services/property/v1/_create",
+      "displayName": "Create RL Property",
+      "orderNumber": 11,
+      "enabled": false,
+      "serviceCode": "RENT_N_LEASE",
+      "code": "RNL",
+      "path": ""
+    },
+    {
+      "id": 8911004,
+      "name": "UpdateRLProperty",
+      "url": "/rl-services/property/v1/_update",
+      "displayName": "Update RL Property",
+      "orderNumber": 12,
+      "enabled": false,
+      "serviceCode": "RENT_N_LEASE",
+      "code": "RNL",
+      "path": ""
+    },
+    {
+      "id": 8911005,
+      "name": "SearchRLProperty",
+      "url": "/rl-services/property/v1/_search",
+      "displayName": "Search RL Property",
+      "orderNumber": 13,
+      "enabled": false,
+      "serviceCode": "RENT_N_LEASE",
+      "code": "RNL",
+      "path": ""
+    },
+    {
       "id": 8910973,
       "name": "Rent and LEase BillGenie",
       "url": "/egov-searcher/bill-genie/rentandleasebills/_get",

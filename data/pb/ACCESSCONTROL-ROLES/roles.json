@@ -1197,6 +1197,12 @@
       "groupId": "006"
     },
     {
+      "code": "RL_ADMIN",
+      "name": "RL Admin",
+      "description": "Admin role for Rent And Lease master setup (Area and Property) and APIs",
+      "groupId": "006"
+    },
+    {
       "code": "OBPAS_READ_ONLY",
       "name": "OBPAS_READ_ONLY",
       "description": "OBPAS NOC workflow Approver",
