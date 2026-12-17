@@ -806,6 +806,36 @@
         "isClosed": false,
         "transferClosingBalance": false,
         "module": "ADV"
-      }
+      },
+		{
+        "id": "34",
+        "tenantId": "pb",
+        "finYearRange": "2025-26",
+        "name": "2024-25",
+        "code": "2024-25",
+        "startingDate": 1743465600000,
+        "endingDate": 1775001599000,
+        "active": true,
+        "isActiveForPosting": true,
+        "isClosed": false,
+        "transferClosingBalance": false,
+        "module": "FIRENOC"  
+         
+       },
+		{
+        "id": "34",
+        "tenantId": "pb",
+        "finYearRange": "2026-27",
+        "name": "2024-25",
+        "code": "2024-25",
+        "startingDate": 1775001600000,
+        "endingDate": 1806517799000,
+        "active": true,
+        "isActiveForPosting": true,
+        "isClosed": false,
+        "transferClosingBalance": false,
+        "module": "FIRENOC"  
+         
+       },
     ]
   }
