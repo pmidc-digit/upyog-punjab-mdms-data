@@ -46346,6 +46346,60 @@
       "actioncode": "",
       "tenantId": "pb"
     },
+	 {
+	  "rolecode": "HRMS_ADMIN",
+	  "actionid": 89001137,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "STADMIN",
+	  "actionid": 89001137,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "SUPERUSER",
+	  "actionid": 89001137,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "HRMS_ADMIN",
+	  "actionid": 89001138,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "STADMIN",
+	  "actionid": 89001138,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "SUPERUSER",
+	  "actionid": 89001138,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "HRMS_ADMIN",
+	  "actionid": 89001139,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "STADMIN",
+	  "actionid": 89001139,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
+	{
+	  "rolecode": "SUPERUSER",
+	  "actionid": 89001139,
+	  "actioncode": "",
+	  "tenantId": "pb"
+	},
     {
       "rolecode": "OBPAS REPORTS",
       "actionid": 89008042,
