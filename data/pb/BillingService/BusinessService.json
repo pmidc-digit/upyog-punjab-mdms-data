@@ -397,6 +397,20 @@
       "billGineiURL" : "egov-searcher/bill-genie/mcollectbills/_get"
     },
     {
+      "businessService": "O&M Fee.New Water Meter Fee",
+      "code": "OM.Water_new_water_meter_fee",
+      "collectionModesNotAllowed": [
+        ""
+      ],
+      "partPaymentAllowed": false,
+      "isAdvanceAllowed": false,
+      "isVoucherCreationEnabled": true,
+      "isActive": true,
+      "type": "Adhoc",
+      "cancelReceipt": true,
+      "billGineiURL" : "egov-searcher/bill-genie/mcollectbills/_get"
+    },
+    {
       "businessService": "Naksha_Building Manual Fees.Naksha renew fees",
       "code": "NKS.Naksha_renew_fees",
       "collectionModesNotAllowed": [

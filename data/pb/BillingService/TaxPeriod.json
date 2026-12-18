@@ -4944,6 +4944,14 @@
       "service": "rl-services",
       "code": "RL-2000-29",
       "financialYear": "2000-29"
+    },
+    {
+      "fromDate": 1396310399000,
+      "toDate": 1869695999000,
+      "periodCycle": "ANNUAL",
+      "service": "OM.Water_new_water_meter_fee",
+      "code": "OMWATERNEW_METERFEE",
+      "financialYear": "2014-29"
     }
  ]
 }

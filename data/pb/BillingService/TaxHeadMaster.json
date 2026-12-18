@@ -8955,6 +8955,46 @@
       "IsBillamend": true,
       "order": "1",
       "isRequired": false
+    },
+    {
+      "category": "TAX",
+      "service": "OM.Water_New Water Meter_fee",
+      "name": "OM.WATER_NEW_WATER_METER_FEES_TAX",
+      "code": "OM.WATER_NEW_WATER_METER_FEES_TAX",
+      "isDebit": false,
+      "isActualDemand": true,
+      "order": "1",
+      "isRequired": true
+    },
+    {
+      "category": "CHARGES",
+      "service": "OM.Water_New Water Meter_fees",
+      "name": "OM.WATER_NEW_WATER_METER_FEES_FIELD_FEE",
+      "code": "OM.WATER_NEW_WATER_METER_FIELD_FEE",
+      "isDebit": false,
+      "isActualDemand": false,
+      "order": "0",
+      "isRequired": false
+    },
+     {
+      "category": "TAX",
+      "service": "OM.Water_New Water Meter_fees",
+      "name": "OM.WATER_NEW_WATER_METER_FEES_CGST",
+      "code": "OM.WWATER_NEW_WATER_METER_FEES_CGST",
+      "isDebit": false,
+      "isActualDemand": false,
+      "order": "0",
+      "isRequired": false
+    },
+    {
+      "category": "TAX",
+      "service": "OM.Water_New Water Meter_fees",
+      "name": "OM.ATER_NEW_WATER_METER_FEES_SGST",
+      "code": "OM.ATER_NEW_WATER_METER_FEES_SGST",
+      "isDebit": false,
+      "isActualDemand": false,
+      "order": "0",
+      "isRequired": false
     }
   ]
 }
