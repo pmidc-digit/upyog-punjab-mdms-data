@@ -57,6 +57,13 @@
           "active": true
         }
       ],
+      "nonSchemeArea": [
+        {
+          "code": "AFFORDABLE",
+          "value": "Affordable",
+          "active": true
+        }
+      ],
       "cluApprove": [
         {
           "code": "YES",
