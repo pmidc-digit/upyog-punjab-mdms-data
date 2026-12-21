@@ -46562,6 +46562,12 @@
       "actionid": 8911005,
       "actioncode": "RNL",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "DASHBOARD_INTEGRATION",
+      "actionid": 1782,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }

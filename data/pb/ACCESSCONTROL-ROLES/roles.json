@@ -1438,6 +1438,12 @@
       "name": "OBPAS NoC Rollback Approver",
       "description": "OBPAS NOC Rollback Approver",
       "groupId": "004"
+    },
+    {
+      "code": "DASHBOARD_INTEGRATION",
+      "name": "Dashboard Integration",
+      "description": "Role for Dashboard integration access",
+      "groupId": "031"
     }
   ]
 }
