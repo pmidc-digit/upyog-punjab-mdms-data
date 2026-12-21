@@ -29,22 +29,22 @@
                 "params": [
                     {
                         "key": "assignedtenattids",
-                        "value": "$.BPA.[0].tenantId",
+                        "value": "$.BPA.*.tenantId",
                         "mdmsMapping": null
                     },
                     {
                         "key": "zones",
-                        "value": "$.BPA.[0].additionalDetails.zonenumber",
+                        "value": "$.BPA.*.additionalDetails.zonenumber",
                         "mdmsMapping": null
                     },
                     {
                         "key": "categories",
-                        "value": "$.BPA.[0].additionalDetails.categories",
+                        "value": "$.BPA.*.additionalDetails.categories",
                         "mdmsMapping": null
                     },
                     {
                         "key": "subcategories",
-                        "value": "$.BPA.[0].additionalDetails.subcategories",
+                        "value": "$.BPA.*.additionalDetails.subcategories",
                         "mdmsMapping": null
                     },
                     {
