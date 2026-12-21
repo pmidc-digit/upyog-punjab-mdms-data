@@ -26233,6 +26233,39 @@
       "serviceCode": "OBPASBPAREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 89001140,
+      "name": "Workflow Pendency Search",
+      "url": "/egov-searcher/workflow-pendency/pendencySearch/_get",
+      "displayName": "Workflow Pendency Search",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "egov-searcher",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001141,
+      "name": "Workflow Pendency Summary",
+      "url": "/egov-searcher/workflow-pendency/pendencySummary/_get",
+      "displayName": "Workflow Pendency Summary",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "egov-searcher",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 89001142,
+      "name": "Workflow Pendency Count",
+      "url": "/egov-searcher/workflow-pendency/pendencyCount/_get",
+      "displayName": "Workflow Pendency Count",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "egov-searcher",
+      "code": "null",
+      "path": ""
     }
   ]
 }
