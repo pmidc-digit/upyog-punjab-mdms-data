@@ -2292,6 +2292,147 @@
           ]
         }
       ]
+    },
+    {
+      "key": "PendencyReport",
+      "roleAttributeAccessList": [
+        {
+          "roleCode": "Pendency Reports",
+          "attributeAccessList": [
+            {
+              "attribute": {
+                "jsonPath": "*/username"
+              },
+              "accessType": "PLAIN"
+            }
+          ]
+        },
+        {
+          "roleCode": "STADMIN",
+          "attributeAccessList": [
+            {
+              "attribute": {
+                "jsonPath": "*/username"
+              },
+              "accessType": "PLAIN"
+            }
+          ]
+        },
+        {
+          "roleCode": "SUPERUSER",
+          "attributeAccessList": [
+            {
+              "attribute": {
+                "jsonPath": "*/username"
+              },
+              "accessType": "PLAIN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "WorkflowPendency",
+      "roleAttributeAccessList": [
+        {
+          "roleCode": "EMPLOYEE",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "PTCEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "PT_APPROVER",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "WS_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "SW_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "TL_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "TL_CEMP_FORLEGACY",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "NOC_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "NDCCEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "CHB_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "GC_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "RL_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        },
+        {
+          "roleCode": "REV_CEMP",
+          "attributeAccessList": [
+            { "attribute": { "jsonPath": "*/username" }, "accessType": "PLAIN" },
+            { "attribute": { "jsonPath": "*/assignee_name" }, "accessType": "PLAIN" }
+          ]
+        }
+      ]
     }
   ]
 }
