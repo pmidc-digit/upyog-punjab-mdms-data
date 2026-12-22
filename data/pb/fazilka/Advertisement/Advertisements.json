@@ -225,6 +225,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -240,6 +242,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -255,6 +259,8 @@
       "available": true,
       "locationCode": "GAUSHALA_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -270,6 +276,8 @@
       "available": true,
       "locationCode": "GAUSHALA_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -285,6 +293,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -300,6 +310,8 @@
       "available": true,
       "locationCode": "BORDER_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -315,6 +327,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -330,6 +344,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -345,6 +361,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -360,6 +378,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -375,6 +395,8 @@
       "available": true,
       "locationCode": "BUS_STAND",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -390,6 +412,8 @@
       "available": true,
       "locationCode": "BORDER_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -405,6 +429,8 @@
       "available": true,
       "locationCode": "COLLEGE_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -420,6 +446,8 @@
       "available": true,
       "locationCode": "BORDER_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -435,6 +463,8 @@
       "available": true,
       "locationCode": "GAUSHALA_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -450,6 +480,8 @@
       "available": true,
       "locationCode": "RAILWAY_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -465,6 +497,8 @@
       "available": true,
       "locationCode": "FREEDOM_FIGHTER_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -480,6 +514,8 @@
       "available": true,
       "locationCode": "DEAD_HOUSE_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     },
     {
@@ -495,6 +531,8 @@
       "available": true,
       "locationCode": "ARYA_SAMAJ_ROAD",
       "feeType": "ADV_BOOKING_FEES",
+      "scheduleType": "MONTHLY",
+      "rentalType": "FIXED",
       "taxApplicable": true
     }
   ]
