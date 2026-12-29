@@ -1,0 +1,51 @@
+{
+  "tenantId": "pb",
+  "moduleName": "Workflow",
+  "obpasbusinessservices": [
+    {
+      "ulbType": "Municipal Council",
+      "businessservice": [
+        "BPA_NP",
+        "BPA_NP_HIGH",
+        "BPA_NP_OTH",
+        "BPA_LOW",
+        "CLU_NP",
+        "CLU_NP_HIGH",
+        "CLU_NP_OTH",
+        "NOC_NP",
+        "Layout_mcl_up",
+        "Layout_mcl_abv"
+      ]
+    },
+    {
+      "ulbType": "Nagar Panchayat",
+      "businessservice": [
+        "BPA_NP",
+        "BPA_NP_HIGH",
+        "BPA_NP_OTH",
+        "BPA_LOW",
+        "CLU_NP",
+        "CLU_NP_HIGH",
+        "CLU_NP_OTH",
+        "NOC_NP",
+        "Layout_mcl_up",
+        "Layout_mcl_abv"
+      ]
+    },
+    {
+      "ulbType": "Municipal Corporation",
+      "businessservice": [
+        "BPA_MC",
+        "BPA_MC_HIGH",
+        "BPA_MC_OTH",
+        "BPA_LOW",
+        "CLU_MC",
+        "CLU_MC_HIGH",
+        "CLU_MC_OTH",
+        "NOC_MC",
+        "Layout_mco_abv",
+        "Layout_mcUp"
+      ]
+    }
+  ]
+}
