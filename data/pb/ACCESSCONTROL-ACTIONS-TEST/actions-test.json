@@ -26323,6 +26323,237 @@
       "enabled": true,
       "serviceCode": "PENDENCYREPORTS",
       "path": ""
+    },
+    {
+      "id": 78920001,
+      "name": "ADV Reports Count",
+      "url": "/report/rainmaker-adv/count/_get",
+      "displayName": "ADV Reports Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "ADVREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920002,
+      "name": "CHALLAN Reports Count",
+      "url": "/report/rainmaker-ch/count/_get",
+      "displayName": "CHALLAN Reports Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "CHALLANREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920003,
+      "name": "Venue Booking Reports Count",
+      "url": "/report/rainmaker-chb/count/_get",
+      "displayName": "Venue Booking Reports Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "CHBREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920004,
+      "name": "HRMSEmployee wise Report Count",
+      "url": "/report/rainmaker-hrms/count/_get",
+      "displayName": "HRMSEmployee wise Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "HRMSREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920005,
+      "name": "wspendencydetails Count",
+      "url": "/report/rainmaker-misc/count/_get",
+      "displayName": "Pendency Details - Water Service Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "MiscReceipt",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920006,
+      "name": "NDC Reports Count",
+      "url": "/report/rainmaker-ndc/count/_get",
+      "displayName": "NDC Reports Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "NDCREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920007,
+      "name": "FIRENOC Report_V2 Count",
+      "url": "/report/rainmaker-noc/count/_get",
+      "displayName": "FIRENOC Report_V2 Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "REPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920008,
+      "name": "BUILDING PLAN REPORTS Count",
+      "url": "/report/rainmaker-obpas_bpa/count/_get",
+      "displayName": "BUILDING PLAN REPORTS Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "OBPASBPAREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920009,
+      "name": "OBPAS CLU REPORTS Count",
+      "url": "/report/rainmaker-obpas_clu/count/_get",
+      "displayName": "OBPAS CLU REPORTS Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "OBPASCLUREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920010,
+      "name": "OBPAS LAYOUT REPORTS Count",
+      "url": "/report/rainmaker-obpas_layout/count/_get",
+      "displayName": "OBPAS LAYOUT REPORTS Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "OBPASLAYOUTREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920011,
+      "name": "OBPAS NOC REPORTS Count",
+      "url": "/report/rainmaker-obpas_noc/count/_get",
+      "displayName": "OBPAS NOC REPORTS Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "OBPASNOCREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920012,
+      "name": "Pendency Report Count",
+      "url": "/report/rainmaker-pendency/count/_get",
+      "displayName": "Pendency Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PENDENCYREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920013,
+      "name": "PGR Report Count",
+      "url": "/report/rainmaker-pgr/count/_get",
+      "displayName": "PGR Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PGRREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920014,
+      "name": "PROFESSIONAL REGISTRATION REPORTS Count",
+      "url": "/report/rainmaker-prof_reg/count/_get",
+      "displayName": "PROFESSIONAL REGISTRATION REPORTS Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PROFESSIONALREGISTRATIONREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920015,
+      "name": "PT Report Count",
+      "url": "/report/rainmaker-pt/count/_get",
+      "displayName": "PT Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PROPERTYREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920016,
+      "name": "PET Reports Count",
+      "url": "/report/rainmaker-ptr/count/_get",
+      "displayName": "PET Reports Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PETREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920017,
+      "name": "Rent & Lease Reports Count",
+      "url": "/report/rainmaker-rl/count/_get",
+      "displayName": "Rent & Lease Reports Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "RLREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920018,
+      "name": "AmritsarSummaryEmployeeReport Count",
+      "url": "/report/rainmaker-swach/count/_get",
+      "displayName": "Amritsar Summary Employee Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "PGR",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920019,
+      "name": "TL Report_v2 Count",
+      "url": "/report/rainmaker-tl/count/_get",
+      "displayName": "TL Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "TLREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920020,
+      "name": "UC Report Count",
+      "url": "/report/rainmaker-uc/count/_get",
+      "displayName": "Universal Collection Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "REPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 78920021,
+      "name": "WS Report Count",
+      "url": "/report/rainmaker-ws/count/_get",
+      "displayName": "WS Report Count",
+      "orderNumber": 0,
+      "enabled": true,
+      "serviceCode": "WSREPORTS",
+      "code": "null",
+      "path": ""
     }
   ]
 }
