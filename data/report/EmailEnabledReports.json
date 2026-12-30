@@ -1,0 +1,14 @@
+{
+  "tenantId": "pb",
+  "moduleName": "report",
+  "EmailEnabledReports": [
+    {
+      "code": "ReceiptRegister_V2",
+      "active": true
+    },
+    {
+      "code": "StateCollectionsReport",
+      "active": true
+    }
+  ]
+}
