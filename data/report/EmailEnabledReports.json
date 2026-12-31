@@ -9,6 +9,10 @@
     {
       "code": "StateCollectionsReport",
       "active": true
+    },
+	  {
+      "code": "CashCollectionReport",
+      "active": true
     }
   ]
 }
