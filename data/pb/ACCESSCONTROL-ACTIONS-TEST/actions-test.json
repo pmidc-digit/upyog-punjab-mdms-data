@@ -21952,6 +21952,18 @@
       "path": ""
     },
     {
+      "id": 8900880,
+      "name": "GC Calculator",
+      "url": "/gc-calculator/garbageCalculator/_singledemand",
+      "parentModule": "",
+      "displayName": "Single Demand Generation",
+      "orderNumber": 0,
+      "enabled": false,
+      "serviceCode": "gc-calculator",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 8900947,
       "name": "Create Application",
       "url": "digit-ui-card",
