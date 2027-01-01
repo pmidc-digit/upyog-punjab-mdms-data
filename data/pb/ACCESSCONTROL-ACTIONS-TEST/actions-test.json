@@ -26566,6 +26566,80 @@
       "serviceCode": "WSREPORTS",
       "code": "null",
       "path": ""
+    },
+    {
+      "id": 2298211,
+      "name": "Challan Summary Report",
+      "url": "url",
+      "displayName": "Challan Summary Report",
+      "orderNumber": 1,
+      "queryParams": "",
+      "parentModule": "CHALLAN REPORTS",
+      "enabled": true,
+      "serviceCode": "CHALLANREPORTS",
+      "path": "CHALLAN Reports.Challan Summary Report",
+      "navigationURL": "report/rainmaker-ch/ChallanSummaryReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 2298322,
+      "name": "Challan Summary Report",
+      "url": "/report/rainmaker-ch/ChallanSummaryReport/metadata/_get",
+      "displayName": "Challan Summary Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "CHALLANREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 2298433,
+      "name": "Challan Summary Report",
+      "url": "/report/rainmaker-ch/ChallanSummaryReport/_get",
+      "displayName": "Challan Summary Report",
+      "orderNumber": 1,
+      "enabled": true,
+      "serviceCode": "CHALLANREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 2298511,
+      "name": "State Challan Summary Report",
+      "url": "url",
+      "displayName": "State Challan Summary Report",
+      "orderNumber": 2,
+      "queryParams": "",
+      "parentModule": "CHALLAN REPORTS",
+      "enabled": true,
+      "serviceCode": "",
+      "path": "State Reports.CHALLAN.State Challan Summary Report",
+      "navigationURL": "report/rainmaker-ch/StateChallanSummaryReport",
+      "leftIcon": "action:assignment",
+      "rightIcon": ""
+    },
+    {
+      "id": 2298622,
+      "name": "State Challan Summary Report",
+      "url": "/report/rainmaker-ch/StateChallanSummaryReport/metadata/_get",
+      "displayName": "State Challan Summary Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "CHALLANREPORTS",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 2298733,
+      "name": "State Challan Summary Report",
+      "url": "/report/rainmaker-ch/StateChallanSummaryReport/_get",
+      "displayName": "State Challan Summary Report",
+      "orderNumber": 2,
+      "enabled": true,
+      "serviceCode": "CHALLANREPORTS",
+      "code": "null",
+      "path": ""
     }
   ]
 }

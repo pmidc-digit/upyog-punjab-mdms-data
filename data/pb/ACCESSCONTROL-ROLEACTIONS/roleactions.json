@@ -47426,6 +47426,42 @@
       "actionid": 78920021,
       "actioncode": "",
       "tenantId": "pb"
+    },
+    {
+      "rolecode": "CHALLAN REPORT",
+      "actionid": 2298211,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "CHALLAN REPORT",
+      "actionid": 2298322,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "CHALLAN REPORT",
+      "actionid": 2298433,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 2298511,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 2298622,
+      "actioncode": "",
+      "tenantId": "pb"
+    },
+    {
+      "rolecode": "STADMIN",
+      "actionid": 2298733,
+      "actioncode": "",
+      "tenantId": "pb"
     }
   ]
 }
